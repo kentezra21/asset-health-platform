@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+data/platform.db
+training/
+notebooks/
+*.md

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+data/platform.db
+models/*.joblib
+data/sim_data.csv

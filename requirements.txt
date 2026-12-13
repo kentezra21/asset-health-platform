@@ -1,0 +1,12 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+a2wsgi>=1.10
+pydantic>=2.7
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+xgboost>=2.0
+joblib>=1.4
+dash>=2.17
+dash-bootstrap-components>=1.6
+plotly>=5.22
